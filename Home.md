@@ -1,6 +1,8 @@
 Welcome to the StochChess wiki!
 This page is going to be used for my development timeline.
 
+Update coming 4/23/19 at around 6:00 pm with major bug fixes
+
 At some point actual chess notation needs to be adopted
 1. Training
 2. Implement full stochastic method (current is totally random, whereas this will be 30% from where it was)
