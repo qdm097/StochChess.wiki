@@ -1,5 +1,5 @@
 Welcome to the StochChess wiki!
-This page is going to be used for my development timeline.
+This page is going to be used for my development timeline (until I move it to the projects tab).
 
 Features to add:
 
@@ -8,4 +8,4 @@ Features to add:
 3. Single-neuron descent
 4. Increase depth of foresight (look more moves into the future)
 5. Make all processes Async
-6. Increase speed / optimization / bugfixes
+6. Increase speed / optimization / bug fixes
