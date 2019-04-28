@@ -6,7 +6,7 @@ Alpha is coming soon! Bugs seem to be resolved, and disregarding any potential m
 Features to add:
 
 1. Actual chess notation
-2. Stochastic wave sampling
+2. Real stochastic descent
 3. Single-neuron descent
 4. Increase depth of foresight (look more moves into the future)
 5. Make all processes Async
