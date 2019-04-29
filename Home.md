@@ -1,7 +1,7 @@
 Welcome to the StochChess wiki!
 This page is going to be used for my development timeline (until I move it to the projects tab).
 
-Alpha is coming soon! Bugs seem to be resolved, and disregarding any potential major setback(s), it should release within the week.
+Next update will have the value of the board as a whole incorporated into the last layer neuron.
 
 Features to add:
 
