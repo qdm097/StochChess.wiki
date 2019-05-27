@@ -6,8 +6,5 @@ Next update will have the value of the board as a whole incorporated into the la
 Features to add:
 
 1. Actual chess notation
-2. Real stochastic descent
-3. Single-neuron descent
-4. Increase depth of foresight (look more moves into the future)
-5. Make all processes Async
-6. Increase speed / optimization / bug fixes
+2. Make all processes Async
+3. Increase speed / optimization / bug fixes
